@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eef2f5;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Container */
+.help-container {
+    max-width: 900px;
+}
+
+/* Headings */
+.help-container h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #5f7da8;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* FAQ */
+.faq {
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 10px;
+    background: #fdfefe;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    text-align: left;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+/* Contact Info */
+.contact-box {
+    background: #fdfefe;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: 40px 1fr 1.2fr;
+    align-items: center;
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-row:last-child {
+    border-bottom: none;
+}
+
+.icon {
+    font-size: 16px;
+}
+
+.details strong {
+    font-size: 13px;
+}
+
+.details p {
+    font-size: 11px;
+    color: #666;
+    margin: 2px 0 0;
+}
+
+.value {
+    font-size: 13px;
+    text-align: right;
+}
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+<div class="help-container">
+
+    <h2>Help & Contact</h2>
+    <p class="subtitle">
+        Find answers to common questions or get in touch with our support team.
+    </p>
+
+    <!-- FAQ Section -->
+    <h3>Frequently Asked Questions</h3>
+
+    <div class="faq">
+        <div class="faq-item">
+            <button class="faq-question">
+                How do I apply for a ration card?
+                <span>▾</span>
+            </button>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What documents are required for application?
+                <span>▾</span>
+            </button>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can I track my application status?
+                <span>▾</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Contact Info -->
+    <h3>Contact Information</h3>
+
+    <div class="contact-box">
+
+        <div class="contact-row">
+            <div class="icon">☎</div>
+            <div class="details">
+                <strong>Helpline Number</strong>
+                <p>Available Monday to Friday, 9 AM to 6 PM</p>
+            </div>
+            <div class="value">+91-123-456-7890</div>
+        </div>
+
+        <div class="contact-row">
+            <div class="icon">✉</div>
+            <div class="details">
+                <strong>Email Support</strong>
+                <p>Response within 2 business days</p>
+            </div>
+            <div class="value">support@rationcard.gov.in</div>
+        </div>
+
+        <div class="contact-row">
+            <div class="icon">📍</div>
+            <div class="details">
+                <strong>Office Address</strong>
+                <p>Visit during office hours</p>
+            </div>
+            <div class="value">
+                Ration Card Department, Government Building, New Delhi, India
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

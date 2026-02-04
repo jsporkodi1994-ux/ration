@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div class="steps">
+    <div class="step completed">1</div>
+    <div class="line active-line"></div>
+
+    <div class="step completed">2</div>
+    <div class="line active-line"></div>
+
+    <div class="step active">3</div>
+    <div class="line"></div>
+
+    <div class="step">4</div>
+</div>
+
+<!-- Form Container -->
+<div class="form-container">
+    <h2>Family Details</h2>
+    <p class="note">
+        Please provide details of all family members to be included in the ration card.
+    </p>
+
+    <h4>Add Family Member</h4>
+
+    <div class="member-form">
+        <select>
+            <option>Select Relationship</option>
+            <option>Spouse</option>
+            <option>Child</option>
+            <option>Parent</option>
+        </select>
+
+        <input type="number" placeholder="Age">
+        <input type="text" placeholder="Aadhaar Number">
+
+        <button class="add-btn">Add Member</button>
+    </div>
+
+    <h4>Family Members</h4>
+
+    <div class="table-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>Relationship</th>
+                    <th>Age</th>
+                    <th>Aadhaar Number</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Spouse</td>
+                    <td>32</td>
+                    <td>XXXX-XXXX-1234</td>
+                </tr>
+                <tr>
+                    <td>Child</td>
+                    <td>10</td>
+                    <td>XXXX-XXXX-5678</td>
+                </tr>
+                <tr>
+                    <td>Child</td>
+                    <td>5</td>
+                    <td>XXXX-XXXX-9012</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="btn-wrapper">
+        <a href="two.html">Previous</a>
+        <a href="four.html">Next</a>
+    </div>
+</div>
+
+
+
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

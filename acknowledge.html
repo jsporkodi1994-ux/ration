@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="container"> 
+        <h2>Acknowledgment</h2> 
+        <p class="success">Application Submitted Successfully</p> 
+        <p class="subtext">Your ration card application has been received successfully.</p>
+         <!-- Application Details --> 
+        <div class="section">
+             <h3>Application Details</h3> 
+             <p><strong>Application Number:</strong> RC2025XXXXX</p> 
+             <p><strong>Applicant Name:</strong> Sarah Johnson</p> 
+             <p><strong>Application Type:</strong> New Ration Card</p> 
+             <p><strong>Submission Date:</strong> 15/07/2024</p> 
+             <p><strong>Current Status:</strong> Under Verification</p> 
+        </div> 
+        <!-- Next Steps -->
+        <div class="section">
+             <h3>Next Steps</h3> 
+             <label><input type="checkbox" checked disabled> Your application will be verified by the concerned authority.
+            </label><br> 
+            <label><input type="checkbox" checked disabled> Field verification may be conducted if required.</label><br>
+             <label><input type="checkbox" checked disabled> You will be notified once the status is updated.</label>
+            
+            </div> <!-- Note --> 
+            <p class="note">Note: Please keep the Application Number for future reference.</p>
+             <!-- Buttons -->
+         <div class="buttons">
+             <button class="status">View Application Status</button>
+              <a href="dwtrack.html" class="download">Download Acknowledgment (PDF)</a>
+             </div> <!-- Home Link -->
+              <div class="home-link"> 
+                <a href="home.html">Go to Home</a>
+             </div> 
+            </div>
+
+
+
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

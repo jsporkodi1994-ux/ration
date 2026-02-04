@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eef2f5;
+  
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+}
+
+/* Main container */
+.track-container {
+    width: 460px;
+    background: #eef2f5;
+    padding: 20px 30px;
+}
+
+.track-container h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Form */
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border-radius: 4px;
+    border: 1px solid #dcdcdc;
+    background: #fdfefe;
+    font-size: 13px;
+}
+
+/* Button */
+button {
+    display: block;
+    margin: 10px auto 25px;
+    padding: 8px 20px;
+    background: #3b3f8f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2f3275;
+}
+
+/* Help text */
+.help {
+    text-align: center;
+    font-size: 11px;
+    color: #5f7da8;
+}
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div class="track-container">
+    <h2>Track Your Application Status</h2>
+
+    <form>
+        <label>Application Number</label>
+        <input type="text" value="UCS2006054857621">
+
+        <label>Registered Mobile Number</label>
+        <input type="text" value="9365875485">
+
+        <a href="status.html">View Status</a>
+    </form>
+
+    <p class="help">
+        For any queries, please contact our helpline at <strong>1800-123-4567</strong>
+    </p>
+</div>
+
+
+
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .register{ border: 1px solid #3b3f8f; background-color: #373C7D; color: white;padding: 5px;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <h2>New User Registration</h2>
+    <form>
+        <label for="name">Full Name</label><br><br>
+        <input type="text" placeholder="Enter your full name"><br><br>
+        <label for="num">Mobile Number</label><br><br>
+        <input type="tel" placeholder="Enter your Mobile number"><br><br>
+        <button type="button" id="getOtpBtn">Get OTP    </button><br>
+        <br>
+        <label for="otp">OTP</label><br><br>
+        <input type="number" placeholder="Enter OTP"><br><br>
+        <label for="aadhar">Aadhar Number</label><br><br>
+        <input type="number" placeholder="Enter your Aadhar number"><br><br>
+        <label for="password">Full Name</label><br><br>
+        <input type="password" placeholder="Enter password"><br><br>
+        <a href="login.html" class="register">Register</a><br>
+        <p style="color: #373C7D;"> Already have an account ? Login</p>
+
+    
+    
+    </form>
+    <div id="otpModal" class="modal"> 
+        <div class="modal-content"> 
+            <span class="close">&times;</span>
+            <h3>Government E-Portal</h3>
+            <p>Your OTP is: <strong>232345</strong></p>
+            <p>Related about ration card application</p> 
+        </div>
+     </div>
+
+     <script>
+        // Get elements
+const modal = document.getElementById("otpModal");
+const btn = document.getElementById("getOtpBtn");
+const span = document.querySelector(".close");
+
+// Show modal on button click
+btn.onclick = function() {
+  modal.style.display = "block";
+}
+
+// Close modal when clicking X
+span.onclick = function() {
+  modal.style.display = "none";
+}
+
+// Close modal when clicking outside of modal content
+window.onclick = function(event) {
+  if (event.target === modal) {
+    modal.style.display = "none";
+  }
+}
+
+     </script>
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

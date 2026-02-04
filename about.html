@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eef2f5;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Main container */
+.about-container {
+    max-width: 820px;
+}
+
+/* Headings */
+.about-container h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.about-container h3 {
+    font-size: 14px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+/* Text */
+.about-container p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* List */
+.about-container ul {
+    font-size: 13px;
+    margin-left: 20px;
+}
+
+.about-container li {
+    margin-bottom: 6px;
+}
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div class="about-container">
+    <h2>About the Ration Card Portal</h2>
+
+    <p>
+        The Ration Card Portal is an initiative by the Department of Food and Civil
+        Supplies to streamline the process of applying for, tracking, and managing
+        ration cards. This portal aims to provide a user-friendly and efficient platform
+        for citizens to access essential services related to their ration cards.
+    </p>
+
+    <h3>Purpose</h3>
+    <p>
+        The primary purpose of this portal is to simplify the application process for
+        new ration cards, allow users to track the status of their applications in
+        real-time, and provide a convenient way to manage existing ration cards.
+        It also serves as a central hub for information and updates regarding
+        ration card policies and procedures.
+    </p>
+
+    <h3>Responsible Department</h3>
+    <p>
+        This portal is managed and maintained by the Department of Food and Civil
+        Supplies, Government of India. The department is responsible for ensuring
+        the efficient distribution of essential commodities to eligible citizens
+        through the Public Distribution System (PDS).
+    </p>
+
+    <h3>Contact Information</h3>
+    <p>
+        For any queries or assistance, please contact the Department of Food and
+        Civil Supplies through the following channels:
+    </p>
+
+    <ul>
+        <li>Helpline: 1800-123-4567</li>
+        <li>Email: support@rationcard.gov.in</li>
+        <li>
+            Address: Department of Food and Civil Supplies,
+            Central Secretariat, New Delhi, India
+        </li>
+    </ul>
+
+    <h3>Feedback</h3>
+    <p>
+        We value your feedback and suggestions. Please use the feedback form
+        available on the portal to share your thoughts and help improve our services.
+    </p>
+</div>
+
+
+
+
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

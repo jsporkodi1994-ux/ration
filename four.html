@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="container"> 
+        <!-- Step Indicator --> 
+         <div class="steps">
+             <span class="step active">1</span>
+             <span class="step">2</span> 
+             <span class="step">3</span> 
+             <span class="step">4</span> 
+        </div> 
+        <h2>Upload Documents</h2> 
+        <p>Please upload the following documents to complete your application.
+             Ensure all documents are clear and legible.</p>
+              <!-- Document Upload List --> 
+        <div class="upload-list"> 
+            <div class="upload-item">
+                 <label>Aadhaar Card</label>
+                 <input type="file" id="aadhaar"> 
+            </div>
+            <div class="upload-item">
+                 <label>Address Proof</label> 
+                 <input type="file" id="address">
+            </div> 
+            <div class="upload-item"> 
+                <label>Income Certificate</label>
+                <input type="file" id="income">
+             </div> 
+             <div class="upload-item">
+                 <label>Passport Photo</label>
+                  <input type="file" id="photo">
+            </div>
+            <div class="upload-item"> 
+                    <label>Marriage Certificate</label>
+                    <input type="file" id="marriage"> 
+            </div> 
+        </div> <!-- Navigation Buttons --> 
+        <div class="buttons"> 
+            <a href="three.html"  class="prev">Previous</a> 
+            <a href="review.html" class="submit">Submit Application</a>
+         </div>
+         </div>
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #eef2f5;
+    color: #333;
+}
+
+/* Hero Section */
+.hero {
+    background: url("home.PNG") no-repeat center center/cover;
+    height: 360px;
+    border-radius: 6px;
+    margin: 20px;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.55);
+    height: 100%;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.overlay h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn-group {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background-color: #3b3f8f;
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background-color: #2f3275;
+}
+
+.btn.secondary {
+    background-color: #fff;
+    color: #000;
+}
+
+.btn.secondary:hover {
+    background-color: #e2e2e2;
+}
+
+/* Content Section */
+.content {
+    background: #eef2f5;
+    padding: 30px 60px;
+}
+
+.content h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.content p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Bottom Button */
+.center-btn {
+    text-align: center;
+    margin-top: 30px;
+}
+.hero{position: relative;}
+.overlay{position: absolute;
+top: 10%;left: 10%;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div><br><br>
+
+      <section class="hero">
+    
+            <img src="home.jpg" width="50%">
+      
+        <div class="overlay">
+            
+            <h1>Ration Card Services Portal</h1>
+            <p>Apply, track, and manage your ration card online.</p>
+
+            <div class="btn-group">
+                <a href="new.html" class="btn primary">Apply for New Ration Card</a>
+                <a href="track.html" class="btn secondary">Check Application Status</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content">
+        <h2>Eligibility and Required Documents</h2>
+        <p>
+            To be eligible for a ration card, applicants must be residents of the state
+            and not possess any existing ration card. Required documents typically include
+            proof of residence (e.g., Aadhaar card, voter ID), proof of identity
+            (e.g., PAN card, passport), and a recent passport-sized photograph.
+            Specific requirements may vary, so please refer to the detailed guidelines
+            for your region.
+        </p>
+
+        <h2>Contact Us</h2>
+        <p>
+            For any queries or assistance, please contact our helpline at
+            <strong>1800-123-4567</strong> or email us at
+            <strong>support@rationcard.gov.in</strong>.
+        </p>
+
+        <div class="center-btn">
+            <a href="#" class="btn primary">Apply for New Ration Card</a>
+        </div>
+    </section>
+
+
+
+
+
+
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

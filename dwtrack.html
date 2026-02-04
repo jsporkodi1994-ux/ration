@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="success-container">
+
+    <img src="girl.PNG" alt="Application Submitted" class="hero-img">
+
+    <h2>Tracking Applications</h2>
+
+    <p class="message">
+        Your application for a new ration card has been successfully submitted.
+        Please keep the following application number for tracking purposes.
+    </p>
+
+    <label>Application Number</label>
+    <input type="text" value="UCS2006054857621" readonly>
+
+    <div class="btn-group">
+        <a href="track.html" class="btn primary">Track Application Status</a>
+        <a href="home.html" class="btn secondary">Go to Dashboard</a>
+    </div>
+
+</div>
+
+
+
+
+
+    
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>
